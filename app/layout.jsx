@@ -1,6 +1,7 @@
 import { Outfit } from "next/font/google";
 import { Toaster } from "react-hot-toast";
 import StoreProvider from "@/app/StoreProvider";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600"] });
@@ -18,6 +19,7 @@ export default function RootLayout({ children }) {
                     <Toaster />
                     {children}
                 </StoreProvider>
+                <Analytics />
             </body>
         </html>
     );
